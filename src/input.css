@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@utility container {
+  margin-inline: auto;
+ width:1200px;
+}
+
+@layer base {
+  body {@apply font-manrope;}
+}
+
+@theme {
+
+  /* Breakpoints */
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-desktop: 80rem;
+
+
+  /* colors */
+
+  --color-gray600: #9397AD;
+  --color-gray100: #F3F6FF;
+  --color-gray700: #565973;
+  --color-gray800: #33354D;
+  --color-gray900: #0B0F19;
+   --color-gray300: #E2E5F1;
+  --color-primary: #6366F1;
+
+  /* Font family */
+
+  --font-manrope: "Manrope", sans-serif;
+
+  /* Shadow */
+ --shadow-1: 0 4.4px 12px -1px rgba(19, 16, 34, 0.06),0 4.4px 12px -1px rgba(19, 16, 34, 0.03); 
+
+}
+
+@layer components {
+  .common_btn {
+    @apply bg-primary px-4 py-5 cursor-pointer
+  }
+}
+
+
